@@ -15,7 +15,7 @@ from streamlit_folium import st_folium
 st.set_page_config(page_title="TDX Smart Traffic 智慧路況戰情室", page_icon="🚦", layout="wide")
 
 CLIENT_ID = "gaox035-9d95f589-c740-4680"
-CLIENT_SECRET = "st.secrets["CLIENT_SECRET"]"
+CLIENT_SECRET = st.secrets["CLIENT_SECRET"]
 
 # ================= 2. 客製化深藍科技風 CSS =================
 st.markdown("""
